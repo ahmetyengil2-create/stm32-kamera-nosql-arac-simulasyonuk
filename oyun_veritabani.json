@@ -1,0 +1,233 @@
+{
+    "ayarlar": {
+        "1": {
+            "arac_hizi": 8,
+            "direksiyon_hassasiyeti": 1.35,
+            "baslangic_cani": 3
+        }
+    },
+    "skorlar": {
+        "1": {
+            "skor": 70,
+            "sure_sn": 11.7,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:15:38"
+        },
+        "2": {
+            "skor": 50,
+            "sure_sn": 9.7,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:15:54"
+        },
+        "3": {
+            "skor": 130,
+            "sure_sn": 24.3,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:16:25"
+        },
+        "4": {
+            "skor": 60,
+            "sure_sn": 11.6,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:16:38"
+        },
+        "5": {
+            "skor": 20,
+            "sure_sn": 7.5,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:16:48"
+        },
+        "6": {
+            "skor": 10,
+            "sure_sn": 9.8,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:17:40"
+        },
+        "7": {
+            "skor": 240,
+            "sure_sn": 22.7,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:18:05"
+        },
+        "8": {
+            "skor": 80,
+            "sure_sn": 16.0,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:18:22"
+        },
+        "9": {
+            "skor": 170,
+            "sure_sn": 30.0,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:18:54"
+        },
+        "10": {
+            "skor": 135,
+            "sure_sn": 14.2,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:23:05"
+        },
+        "11": {
+            "skor": 150,
+            "sure_sn": 12.2,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:23:18"
+        },
+        "12": {
+            "skor": 260,
+            "sure_sn": 20.0,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:23:40"
+        },
+        "13": {
+            "skor": 40,
+            "sure_sn": 9.4,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:24:08"
+        },
+        "14": {
+            "skor": 30,
+            "sure_sn": 12.5,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:24:22"
+        },
+        "15": {
+            "skor": 65,
+            "sure_sn": 10.5,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:24:34"
+        },
+        "16": {
+            "skor": 35,
+            "sure_sn": 11.2,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:24:46"
+        },
+        "17": {
+            "skor": 105,
+            "sure_sn": 14.0,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:25:01"
+        },
+        "18": {
+            "skor": 300,
+            "sure_sn": 15.0,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:25:19"
+        },
+        "19": {
+            "skor": 670,
+            "sure_sn": 69.2,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:29:52"
+        },
+        "20": {
+            "skor": 655,
+            "sure_sn": 64.3,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 00:30:58"
+        },
+        "21": {
+            "skor": 75,
+            "sure_sn": 22.1,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 00:37:42"
+        },
+        "22": {
+            "skor": 50,
+            "sure_sn": 17.6,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 01:10:54"
+        },
+        "23": {
+            "skor": 20,
+            "sure_sn": 18.1,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 09:22:43"
+        },
+        "24": {
+            "skor": 105,
+            "sure_sn": 28.2,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 09:24:46"
+        },
+        "25": {
+            "skor": 40,
+            "sure_sn": 20.4,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 09:25:09"
+        },
+        "26": {
+            "skor": 145,
+            "sure_sn": 36.1,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 09:29:50"
+        },
+        "27": {
+            "skor": 15,
+            "sure_sn": 11.6,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 09:30:03"
+        },
+        "28": {
+            "skor": 420,
+            "sure_sn": 42.8,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:30:47"
+        },
+        "29": {
+            "skor": 30,
+            "sure_sn": 9.4,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:30:58"
+        },
+        "30": {
+            "skor": 80,
+            "sure_sn": 45.6,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:36:35"
+        },
+        "31": {
+            "skor": 10,
+            "sure_sn": 13.2,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:44:41"
+        },
+        "32": {
+            "skor": 90,
+            "sure_sn": 25.2,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:50:27"
+        },
+        "33": {
+            "skor": 235,
+            "sure_sn": 32.9,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:51:02"
+        },
+        "34": {
+            "skor": 395,
+            "sure_sn": 68.4,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:52:12"
+        },
+        "35": {
+            "skor": 145,
+            "sure_sn": 28.7,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:57:38"
+        },
+        "36": {
+            "skor": 80,
+            "sure_sn": 22.9,
+            "kontrol_modu": "EL",
+            "tarih": "2026-12-11 09:58:13"
+        },
+        "37": {
+            "skor": 260,
+            "sure_sn": 45.6,
+            "kontrol_modu": "KAFA",
+            "tarih": "2026-12-11 09:59:00"
+        }
+    }
+}
